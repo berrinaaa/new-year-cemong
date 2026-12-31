@@ -50,11 +50,11 @@ let typingRunId = 0;
 const FINAL_LETTER_CONTENT = {
   salutation: "Happy New Year, My Favorite Person!",
   para1:
-    "Terima kasih sudah hadir dan menemani perjalanan sepanjang tahun 2026 ini. Setiap langkah, cerita sederhana, dan tawa yang terbagi membuat tahun ini terasa jauh lebih hangat dan berarti.",
+    "Thank you for being there and accompanying me on this journey throughout 2026. Every step, simple story, and shared laugh made this year feel so much warmer and more meaningful.",
   para2:
-    "Dari momen pertama yang manis sampai hari-hari paling spontan dan tak terduga, semua kenangan kecil itu selalu punya tempat istimewa. Terima kasih untuk hal-hal kecil, perhatian tulus, dan kesabaran yang selalu bikin nyaman.",
+    "From the sweet first moments to the most spontaneous and unexpected days, all those little memories will always hold a special place. Thank you for the little things, genuine care, and patience that always make everything feel comfortable.",
   para3:
-    "Untuk tahun 2027, semoga selalu dipenuhi kesehatan, kebahagiaan, hal-hal baik, dan mimpi yang satu per satu terwujud. Mari kita buka lembaran baru ini dengan senyum dan cerita yang lebih indah lagi.",
+    "For 2027, may it always be filled with health, happiness, good things, and dreams that come true one by one. Let's open this new chapter with a smile and even more beautiful stories.",
   signature: "Always yours",
 };
 
